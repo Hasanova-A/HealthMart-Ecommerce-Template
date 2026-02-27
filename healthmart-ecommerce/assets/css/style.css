@@ -1,0 +1,408 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css');
+body,*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+
+    text-decoration: none;
+}
+
+li {
+    list-style: none;
+}
+
+header {
+    .top-bar {
+        width: 100%;
+        background-color: #eff4f8;
+
+        a {
+            &:hover {
+                cursor: pointer;
+
+                small {
+                    color: blue;
+                }
+            }
+        }
+    }
+
+    img {
+        width: 170px;
+
+    }
+
+    .middle-bar {
+        .nav-icons {
+           
+            i {
+                &:hover {
+                    cursor: pointer;
+                }
+            }
+        }
+    }
+
+    
+    .end-bar{
+        .tapacam{
+            cursor: pointer;
+            p{
+                &:hover{
+                    color: blue;
+                }
+            }
+        }
+    }
+
+}
+
+main {
+    .hero {
+        img {
+            height: 70vh;
+            object-fit: cover;
+        }
+    }
+
+    .health-products {
+        .card {
+            position: relative;
+            transition-property: transform;
+            overflow: hidden;
+            
+
+            img {
+                &:hover {
+                    transform: scale(1.1);
+
+                    transition: 0.3s;
+                }
+            }
+
+            .card-body {
+                position: absolute;
+            }
+        }
+    }
+
+
+    .health-categories {
+        .card {
+            position: relative;
+            transition-property: transform;
+            overflow: hidden;
+            /* ✨ Əsas hissə */
+
+            img {
+                &:hover {
+                    transform: scale(1.1);
+
+                    transition: 0.3s;
+                }
+            }
+
+        }
+
+        .buttons {
+            button {
+                &:hover {
+                    background-color: aliceblue;
+                    cursor: pointer;
+                }
+            }
+        }
+    }
+
+
+    .new-launches {
+        .card {
+            position: relative;
+            transition-property: transform;
+
+            &:hover {
+                transform: scale(1.1);
+
+                transition: 0.3s;
+            }
+
+
+        }
+
+        .buttons {
+            button {
+                &:hover {
+                    background-color: aliceblue;
+                    cursor: pointer;
+                }
+            }
+        }
+    }
+
+    .pearsonal-care {
+        background-color: #EFF4F8;
+
+        .card {
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            transition-property: transform;
+            overflow: hidden;
+
+            img {
+                width: 50%;
+                height: auto;
+                object-fit: contain;
+                margin-bottom: 10px;
+
+                &:hover {
+                    transform: scale(1.1);
+
+                    transition: 0.3s;
+                }
+
+            }
+        }
+    }
+
+
+    .customer {
+        .container {
+            .row {
+                .card {
+                    background-color: #EFF4F8;
+                    border: none;
+                }
+
+            }
+        }
+    }
+
+    .service-features {
+        .blue {
+            width: 100%;
+            border: 1px solid blue;
+            display: flex;
+            justify-content: space-around;
+
+            .icon {
+
+                i {
+                    font-size: 40px;
+                    color: blue;
+
+                    &:hover {
+                        color: black;
+                        cursor: pointer;
+                    }
+                }
+            }
+        }
+    }
+
+
+    .safe-products {
+        .part1 {
+
+            /* .card{
+                width: 500px;
+                height: 330px;
+                img{
+                    width: 100%;
+                }
+            } */
+            .text {
+                h4 {
+                    font-size: 30px;
+                }
+            }
+        }
+
+        .karusel {
+            .card {
+                position: relative;
+                transition-property: transform;
+
+                &:hover {
+                    transform: scale(1.1);
+
+                    transition: 0.3s;
+                }
+
+
+            }
+        }
+    }
+
+
+    .customer{
+        h6{
+            &:hover{
+                cursor: pointer;
+                color: blue;
+            }
+        }
+    }
+
+
+    .latest-blog{
+         .card {
+
+            
+            position: relative;
+            transition-property: transform;
+            overflow: hidden;
+
+            img {
+                
+
+                &:hover {
+                    transform: scale(1.1);
+
+                    transition: 0.3s;
+                }
+
+            }
+        }
+    }
+}
+
+footer {
+    background-color: #EFF4F8;
+
+
+
+    .footer-links{
+        ul{
+            li{
+                &:hover{
+                    color: blue;
+                    cursor: pointer;
+                }
+            }
+        }
+        .contact{
+            h3{
+                &:hover{
+                    color: blue;
+                    cursor: pointer;
+                }
+            }
+        }
+        .apps-icon{
+            i{
+                &:hover{
+                    cursor: pointer;
+                    transform: scale(1.1);
+                }
+            }
+        }
+    }
+}
+
+
+
+@media (max-width:1024px){
+   header{
+        .top-bar{
+            .one{
+                display: none;
+            }
+        }
+        /* .middle-bar {
+            .orta{
+                margin-top: 3%;
+            }
+        } */
+        
+    }
+     main{
+        .new-launches{
+            .row{
+                display: flex;
+                flex-wrap: wrap;
+            }
+        }
+    }
+}
+
+@media (max-width:768px){
+    header{
+        .top-bar{
+            .one{
+                display: none;
+            }
+        }
+        /* .middle-bar {
+            .orta{
+                margin-top: 3%;
+            }
+        } */
+        
+    }
+    main{
+        .new-launches{
+            row{
+                display: flex;
+                flex-wrap: wrap;
+            }
+        }
+    }
+
+}
+@media (max-width:480px){
+    header{
+        .top-bar{
+            .one{
+                display: none;
+            }
+        }
+        /* .middle-bar {
+            .orta{
+                margin-top: 3%;
+            }
+        } */
+        
+    }
+
+
+    main{
+        .health-categories{
+            .buttons{
+        button{
+            display: none;
+        }
+    }
+        }
+
+        .new-launches{
+            .buttons{
+        button{
+            display: none;
+        }
+        }
+    }
+
+
+    .register{
+        .row{
+            display: flex;
+            flex-direction: column;
+        }
+    }
+    }
+
+    footer{
+        .end{
+            .container{
+                display: flex;
+                flex-direction: column;
+            }
+        }
+    }
+}
